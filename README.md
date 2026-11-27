@@ -15,8 +15,10 @@ cabal run repro --project-file=cabal.project.no-inherit -- 50
 cabal run repro --project-file=cabal.project.reissue -- 50
 ```
 
-The three project files build `network` master (c995641) and the two fixes, each with its
-generated `configure` added, since a git checkout doesn't have one.
+The three project files build `network` master (c995641) and the two fixes,
+[`windows-socket-no-inherit`](https://github.com/codedownio/network/tree/windows-socket-no-inherit)
+and [`winio-reissue-cancelled`](https://github.com/codedownio/network/tree/winio-reissue-cancelled),
+each with its generated `configure` added, since a git checkout doesn't have one.
 
 Each trial makes a connected pair of loopback sockets: one from `socket` and `connect`, one from
 `accept`. In half the trials, a child process (`cmd /c exit`) inherits whatever is inheritable and
@@ -72,4 +74,4 @@ result of 0 bytes, which is end of stream.
 
 `c/thread-agnostic-io.c` shows the Windows behaviour without GHC, and
 https://github.com/codedownio/ghc-winio-shared-handle-repro shows the same failure for an ordinary
-`Handle` (TODO: link), with the kernel details.
+`Handle`, with the kernel details.
