@@ -1,0 +1,7 @@
+-- network windows-socket-no-inherit with the generated configure
+packages: .
+
+source-repository-package
+  type: git
+  location: https://github.com/codedownio/network
+  tag: c5e24e733f940fd99a6830d8add5c881f4b3f6ed

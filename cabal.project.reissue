@@ -1,0 +1,7 @@
+-- network winio-reissue-cancelled with the generated configure
+packages: .
+
+source-repository-package
+  type: git
+  location: https://github.com/codedownio/network
+  tag: ac78073dbb6ae3d1c110db8b9b5f5a345d7442c5

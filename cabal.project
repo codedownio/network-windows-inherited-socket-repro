@@ -1,0 +1,7 @@
+-- network master (c995641) with its generated configure
+packages: .
+
+source-repository-package
+  type: git
+  location: https://github.com/codedownio/network
+  tag: 1c96171f49ce6854538af2feb9aaf219bea3be3f
